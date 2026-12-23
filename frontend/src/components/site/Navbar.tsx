@@ -57,6 +57,14 @@ export function Navbar() {
             >
               Situation Room <ChevronRight className="h-3 w-3" />
             </Link>
+            <span className="hidden sm:inline text-border">|</span>
+            <Link
+              to="/admin"
+              className="bg-emerald-600/15 hover:bg-emerald-600/25 text-emerald-600 dark:text-emerald-400 font-semibold px-2 py-0.5 rounded text-[10px] inline-flex items-center gap-1 border border-emerald-500/30 transition"
+              title="Elections Team Dynamic Content Portal"
+            >
+              Elections Admin
+            </Link>
           </div>
         </div>
       </div>
@@ -151,6 +159,11 @@ export function Navbar() {
               </Button>
               <Button asChild className="w-full bg-[#246A37] text-white text-xs" onClick={() => setOpen(false)}>
                 <Link to="/dashboard">Situation Room</Link>
+              </Button>
+            </div>
+            <div className="pt-2">
+              <Button asChild variant="secondary" className="w-full text-xs font-semibold text-emerald-600" onClick={() => setOpen(false)}>
+                <Link to="/admin">Elections Admin Portal</Link>
               </Button>
             </div>
           </nav>

@@ -775,23 +775,56 @@ The final result should look and feel like the digital platform of a leading int
 
 NOTE: Images space should be kept but no images should be created. focus more on design flow and structure
 
-This project was built with [Lovable](https://lovable.dev).
+## Project Architecture
 
-## Build with Lovable
+The project is structured with a clean separation of concerns into distinct root directories:
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/067ea8e8-c6cc-4669-9ec5-bd20dae94f02).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
 ```
+watching-the-vote/
+├── frontend/             # TanStack Start / React UI & Public Platform
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── admin/    # Elections Team Content Management System
+│   │   │   ├── site/     # Public portal layouts & sections
+│   │   │   └── ui/       # Component primitives
+│   │   ├── routes/
+│   │   │   ├── admin.tsx # /admin route for elections team
+│   │   │   └── ...       # Public routes (elections, reports, news, etc.)
+│   │   └── lib/api.ts    # REST API client with offline fallback
+│   ├── package.json
+│   └── vite.config.ts
+├── backend/              # Node.js REST API Server & File Storage
+│   ├── src/server.js     # REST API with CORS, file upload, & CRUD endpoints
+│   ├── data/store.json   # Persistent JSON datastore
+│   ├── uploads/          # Static file storage for PDFs, docs, & images
+│   └── package.json
+└── package.json          # Root workspace orchestrator
+```
+
+## Running the Project
+
+### 1. Start Both Frontend & Backend
+From the root directory:
+```sh
+# Start frontend
+npm run dev
+
+# Start backend in a separate terminal
+npm run dev:backend
+```
+
+### 2. Available Root Scripts
+- `npm run dev`: Starts the frontend development server
+- `npm run dev:backend`: Starts the backend API server with `--watch`
+- `npm run build`: Compiles the frontend for production
+- `npm run preview`: Previews the production build
+- `npm run start:backend`: Runs the backend in production mode
+
+## Elections Admin Portal (`/admin`)
+
+The elections team can access the dedicated Admin Portal at `/admin` (or via the **Elections Admin** link in the navigation header):
+- **Elections Management**: Add, update, and manage upcoming, planning, and completed election cycles.
+- **Reports & Publications Uploader**: Upload final observation statements, preliminary reports, and research PDFs.
+- **Press Releases & Statements**: Publish real-time media advisories, press releases, and post-election analyses.
+- **Incident Logger**: Track real-time situation room incidents (BVAS failures, logistics delays, voter intimidation).
+- **Direct File Uploader**: Upload PDFs, spreadsheets, and media assets with copyable direct download links.

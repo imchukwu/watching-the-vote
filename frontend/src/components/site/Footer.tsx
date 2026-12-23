@@ -20,6 +20,7 @@ const cols = [
       { to: "/publications", label: "Publications" },
       { to: "/resources", label: "Downloads & Forms" },
       { to: "/media", label: "Media Center" },
+      { to: "/admin", label: "Elections Admin" },
     ],
   },
   {

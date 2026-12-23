@@ -1,0 +1,214 @@
+{
+  "stats": [
+    { "label": "Elections Observed", "value": 24, "suffix": "+" },
+    { "label": "Accredited Observers", "value": 8500, "suffix": "+" },
+    { "label": "States Covered", "value": 36, "suffix": "" },
+    { "label": "Polling Units Reached", "value": 176000, "suffix": "+" },
+    { "label": "Reports Published", "value": 420, "suffix": "" },
+    { "label": "Citizens Reached", "value": 34000000, "suffix": "+" }
+  ],
+  "elections": [
+    {
+      "slug": "2027-general",
+      "name": "2027 General Election",
+      "date": "Feb 2027",
+      "status": "Upcoming",
+      "pu": "176,846",
+      "observers": "3,800",
+      "category": "General",
+      "description": "Comprehensive nationwide observation covering Presidential, Senate, and House of Representatives elections across 774 LGAs."
+    },
+    {
+      "slug": "2026-osun",
+      "name": "2026 Osun Governorship",
+      "date": "Jul 2026",
+      "status": "Planning",
+      "pu": "3,763",
+      "observers": "450",
+      "category": "Governorship",
+      "description": "Off-cycle gubernatorial election observation deploying the Process and Results Verification for Transparency (PRVT) methodology."
+    },
+    {
+      "slug": "2024-ondo",
+      "name": "2024 Ondo Governorship",
+      "date": "Nov 2024",
+      "status": "Completed",
+      "pu": "3,933",
+      "observers": "520",
+      "category": "Governorship",
+      "description": "Final report released verifying official turnout figures and election-day logistics compliance."
+    },
+    {
+      "slug": "2024-edo",
+      "name": "2024 Edo Governorship",
+      "date": "Sep 2024",
+      "status": "Completed",
+      "pu": "4,519",
+      "observers": "610",
+      "category": "Governorship",
+      "description": "Stationary and mobile observer deployment assessing BVAS functionality and collation integrity."
+    },
+    {
+      "slug": "2023-general",
+      "name": "2023 General Election",
+      "date": "Feb 2023",
+      "status": "Completed",
+      "pu": "176,846",
+      "observers": "3,836",
+      "category": "General",
+      "description": "Nigeria's largest independent citizen election observation deployment across all 36 states and the Federal Capital Territory."
+    }
+  ],
+  "reports": [
+    {
+      "id": "r-2024-ondo",
+      "title": "Ondo 2024 Governorship Election: Final Observation Report",
+      "election": "Ondo 2024",
+      "type": "Final Report",
+      "pages": 88,
+      "year": 2024,
+      "date": "2024-11-20",
+      "fileUrl": "/uploads/sample-ondo-2024-report.pdf",
+      "downloadUrl": "#",
+      "summary": "Full statistical audit of voter accreditation, BVAS performance, collation transparency, and observer findings across Ondo State."
+    },
+    {
+      "id": "r-2024-edo",
+      "title": "Edo 2024 Governorship Election: Preliminary Statement",
+      "election": "Edo 2024",
+      "type": "Preliminary Statement",
+      "pages": 24,
+      "year": 2024,
+      "date": "2024-09-22",
+      "fileUrl": "/uploads/sample-edo-2024-prelim.pdf",
+      "downloadUrl": "#",
+      "summary": "Observation statement evaluating commencement of polls, security presence, and early result upload indicators."
+    },
+    {
+      "id": "r-2023-general",
+      "title": "Reviewing the 2023 General Election in Nigeria: The Watching The Vote Assessment",
+      "election": "General 2023",
+      "type": "Final Report",
+      "pages": 210,
+      "year": 2023,
+      "date": "2023-08-15",
+      "fileUrl": "/uploads/sample-general-2023-final.pdf",
+      "downloadUrl": "#",
+      "summary": "Comprehensive 210-page evaluation of institutional readiness, logistical delivery, voter participation, and electoral litigation recommendations."
+    },
+    {
+      "id": "r-2023-off-cycle",
+      "title": "Off-Cycle Governorship Elections 2023: Comparative Analysis (Kogi, Imo, Bayelsa)",
+      "election": "Off-cycle 2023",
+      "type": "Research",
+      "pages": 72,
+      "year": 2023,
+      "date": "2023-12-05",
+      "fileUrl": "/uploads/sample-offcycle-2023.pdf",
+      "downloadUrl": "#",
+      "summary": "Comparative post-election analysis focused on voter apathy, weaponized pre-filled result sheets, and security flashpoints."
+    }
+  ],
+  "news": [
+    {
+      "slug": "wtv-2027-preparations",
+      "date": "2026-07-14",
+      "category": "Press Release",
+      "title": "Yiaga Africa unveils Watching The Vote roadmap for the 2027 general election",
+      "excerpt": "The initiative will deploy over 3,800 accredited citizen observers across all 774 LGAs with updated digital reporting tools.",
+      "content": "Abuja, Nigeria — Yiaga Africa's Watching The Vote (WTV) working group today presented its multi-phase technical roadmap towards the 2027 General Elections. Key pillars include automated polling-unit sample verification, enhanced citizen reporting channels, and proactive pre-election vulnerability mapping.",
+      "author": "Watching The Vote Communications Team"
+    },
+    {
+      "slug": "edo-post-election",
+      "date": "2026-06-02",
+      "category": "Analysis",
+      "title": "Post-election review: what the Edo 2024 governorship taught us",
+      "excerpt": "Turnout patterns, incident hotspots, and INEC's result upload timelines under the microscope.",
+      "content": "An analytical deep dive examining the critical variance between early morning accreditation rates and final uploaded collation results during off-cycle elections.",
+      "author": "Elections Research Desk"
+    },
+    {
+      "slug": "observer-training-batch-11",
+      "date": "2026-05-20",
+      "category": "Observer Stories",
+      "title": "Batch 11 observer training equips 620 new citizen monitors",
+      "excerpt": "Five days of classroom, simulation and ethics training in Abuja and Lagos preparing non-partisan observers.",
+      "content": "Over six hundred non-partisan citizens completed rigorous multi-tier training on sample methodology, code of conduct, mobile encrypted reporting, and rapid incident escalation.",
+      "author": "Field Operations Team"
+    },
+    {
+      "slug": "open-data-portal",
+      "date": "2026-05-04",
+      "category": "Technology",
+      "title": "Open Data portal now publishes anonymised polling-unit micro-data",
+      "excerpt": "Researchers can now download PU-level datasets from every WTV-observed election since 2015.",
+      "content": "In keeping with Yiaga Africa's commitment to open governance and evidence-based democracy research, raw anonymized polling unit datasets are now publicly accessible for academic and civil society scrutiny.",
+      "author": "Data & Innovation Unit"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc-001",
+      "title": "Late arrival of election officials & polling materials",
+      "type": "Logistics Delay",
+      "state": "Kano",
+      "lga": "Nassarawa",
+      "pu": "PU 014/12",
+      "severity": "Medium",
+      "status": "Resolved",
+      "timestamp": "2026-11-22T08:45:00Z",
+      "notes": "INEC SPO arrived with armed security escort at 09:15 AM; voting commenced peacefully."
+    },
+    {
+      "id": "inc-002",
+      "title": "BVAS fingerprint & facial recognition timeout",
+      "type": "Technology Failure",
+      "state": "Lagos",
+      "lga": "Ikeja",
+      "pu": "PU 008/04",
+      "severity": "High",
+      "status": "Investigating",
+      "timestamp": "2026-11-22T09:30:00Z",
+      "notes": "Technical support RAC team notified; backup device requested."
+    },
+    {
+      "id": "inc-003",
+      "title": "Ballot box snatching attempt repelled by community",
+      "state": "Rivers",
+      "lga": "Obio/Akpor",
+      "pu": "PU 021/01",
+      "severity": "Critical",
+      "status": "Escalated",
+      "timestamp": "2026-11-22T10:15:00Z",
+      "notes": "Police mobile force deployed; voting temporarily paused and resumed after perimeter secured."
+    }
+  ],
+  "media": [
+    {
+      "id": "med-001",
+      "title": "Situation Room Data Center - Live Election Monitoring",
+      "category": "Situation Room",
+      "url": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
+      "caption": "Data analysts and statistical verifiers analyzing PRVT observer sample returns in real time.",
+      "date": "2024-11-16"
+    },
+    {
+      "id": "med-002",
+      "title": "Citizen Observers Deployment Briefing",
+      "category": "Field Observers",
+      "url": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80",
+      "caption": "Accredited observers reviewing code of conduct and rapid SMS protocols prior to opening of polls.",
+      "date": "2024-09-21"
+    },
+    {
+      "id": "med-003",
+      "title": "Yiaga Africa Press Conference on Election Readiness",
+      "category": "Press Conference",
+      "url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+      "caption": "Leadership team presenting the pre-election observation findings to national and international press.",
+      "date": "2024-11-14"
+    }
+  ],
+  "uploads": []
+}
